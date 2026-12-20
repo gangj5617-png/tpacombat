@@ -191,6 +191,7 @@ public class TpaCombat implements ModInitializer {
         if (!already) {
             p.sendSystemMessage(Component.literal("§c[컴뱃] §f전투 중입니다! 지금 나가면 사망 처리됩니다."));
             ServerBossEvent bar = new ServerBossEvent(
+                UUID.randomUUID(),
                     Component.literal("§c컴뱃"),
                     BossEvent.BossBarColor.RED,
                     BossEvent.BossBarOverlay.PROGRESS);
