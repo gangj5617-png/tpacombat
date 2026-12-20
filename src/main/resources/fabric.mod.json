@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "tpacombat",
+  "version": "${version}",
+  "name": "TpaCombat",
+  "description": "TPA (수락/거절) + 컴뱃 태그 (보스바, 10초, 도망 시 사망)",
+  "authors": ["me"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["me.example.tpacombat.TpaCombat"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
